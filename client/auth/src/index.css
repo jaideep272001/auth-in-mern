@@ -1,0 +1,55 @@
+.form-elements input{
+   padding: 8px 8px;
+}
+
+.form-elements {
+    padding: 5px;
+}
+
+.btn-submit{
+    justify-content: center;
+    display: flex;
+}
+
+.btn-submit input{
+    padding: 8px 20px;  
+    background-color: white;
+    box-shadow: none;
+    border: 1px solid #ccc; 
+    border-radius: 5px;    
+    cursor: pointer; 
+    margin-top: 10px;      
+}
+
+.form-main{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-content: center;
+}
+
+.form-main form{
+    height: 100vh;
+    align-content: center;
+}
+.h2{
+    display: flex;
+    justify-content: center;
+}
+.span-checkbox{
+    display: flex;
+}
+.span-checkbox span{
+    margin-top: -2px;
+}
+.checkbox-label{
+    display: flex;
+    margin-top: 3px;
+    font-size: 15px;
+}
+.loginButton{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    cursor: pointer;
+}
